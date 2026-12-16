@@ -1,0 +1,20 @@
+# Segredos: NUNCA vão para o repositório
+*.env
+!*.env.exemplo
+*.key
+*.pem
+*.csr
+*.srl
+passwd
+ca-puc/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Arduino / editores
+build/
+.vscode/
+.idea/
